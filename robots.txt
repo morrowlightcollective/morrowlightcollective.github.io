@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morrowlight.org/sitemap.xml
